@@ -1,26 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GlassKit — Legal</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GlassKit</title>
+<meta name="claude:search" content="The home page of GlassKit, a maker of iPhone apps. A split poster of Sharky the poker shark and Forky the chess knight leads to a moving scene and real app footage for each, then a wall of the other apps.">
+<meta name="description" content="GlassKit makes Sharky, Forky and other iPhone apps.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&display=swap" rel="stylesheet">
 <style>
-  :root{color-scheme:light dark}
-  body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:720px;margin:0 auto;padding:40px 20px;color:#111;background:#fff}
-  @media(prefers-color-scheme:dark){body{color:#e7e7e7;background:#0b0b0c}a{color:#6ab7ff}}
-  h1{font-size:28px;margin-bottom:4px}
-  a{color:#0a66c2}
-  ul{padding-left:20px}
-  .muted{color:#888}
-</style>
-</head>
-<body>
-<h1>GlassKit</h1>
-<p class="muted">Small, private iOS apps.</p>
-<ul>
-  <li><a href="privacy.html">Privacy Policy</a></li>
-  <li><a href="terms.html">Terms of Use</a></li>
-</ul>
-<p class="muted">Contact: <a href="mailto:brian.boler340@gmail.com">brian.boler340@gmail.com</a></p>
-</body>
-</html>
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:#fff;color:#14161c;font:700 17px/1.4 ui-rounded,Nunito,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:4px solid #2c7be5;outline-offset:3px}img,video{display:block;max-width:100%}
+header{position:absolute;inset:0 0 auto;z-index:2;padding:22px 24px;text-align:center}h1{display:inline-block;margin:0;padding:8px 20px;border-radius:99px;background:#fff;color:#14161c;font-size:20px;font-weight:900;line-height:1.3}
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:min(100svh,880px);min-height:520px}
+.half{position:relative;overflow:hidden;background:radial-gradient(90% 60% at 50% 45%,var(--g),var(--d));color:var(--i);text-align:center;padding-top:clamp(92px,13vh,130px)}
+.half b{display:block;font-size:clamp(44px,8vw,112px);font-weight:900;line-height:1}.half span{font-size:clamp(17px,2vw,26px)}
+.half img{position:absolute;left:50%;bottom:-4%;height:64%;max-width:none;transform:translateX(-50%);transform-origin:50% 100%;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}.half:hover img{transform:translateX(-50%) scale(1.05) rotate(-2deg)}
+section{background:linear-gradient(var(--g),var(--d));color:var(--i)}.scene{width:100%;aspect-ratio:3840/1646;object-fit:cover}
+.in{max-width:1120px;margin:auto;padding:clamp(36px,6vw,72px) 20px clamp(56px,8vw,110px);text-align:center}h2{margin:0 0 16px;font-size:clamp(44px,7vw,84px);font-weight:900;line-height:1}
+.get{display:inline-block;padding:13px 28px;border-radius:99px;background:#14161c;color:#fff;font-weight:900}.soon{background:#fff;color:#14161c}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,4vw,48px);margin-top:clamp(40px,8vw,96px);align-items:center}
+.phone{padding:3.2%;border-radius:clamp(20px,4.6vw,54px);background:#14161c;box-shadow:0 24px 50px #0004}.phone video{width:100%;aspect-ratio:1320/2868;object-fit:cover;border-radius:clamp(17px,4vw,46px)}.phone:nth-child(2){transform:translateY(-5%) scale(1.06)}
+.more{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:28px 14px;max-width:1040px;margin:auto;padding:clamp(56px,8vw,100px) 20px;font-size:14px;text-align:center}.more img{width:76px;height:76px;margin:0 auto 8px;border-radius:18px;transition:transform .2s}.more a:hover img{transform:translateY(-5px)}
+footer{display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:center;padding:26px 20px 38px;background:#14161c;color:#fff;font-size:15px}footer a{padding:10px 0}footer span{padding:10px 0;opacity:.7}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);height:auto}.half{height:min(54svh,430px);padding-top:26px}.half:first-child{height:min(60svh,490px);padding-top:82px}.half b{font-size:54px}.half img{height:66%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><h1>GlassKit</h1></header><main><div class="hero"><a class="half" href="#sharky" style="--g:#FFC83E;--d:#F2AE1F;--i:#2A1B00"><b>Sharky</b><span>Learn poker</span><img src="media/sharky.webp" alt="Sharky"></a><a class="half" href="#forky" style="--g:#6A35E8;--d:#4B1FB8;--i:#FFFFFF"><b>Forky</b><span>Learn chess</span><img src="media/forky.webp" alt="Forky"></a></div><section id="sharky" style="--g:#FFC83E;--d:#F2AE1F;--i:#2A1B00"><video class="scene" src="media/sharky-scene.mp4" poster="media/sharky-scene.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+<div class="in"><h2>Sharky</h2><span class="get soon">Coming soon</span><div class="phones"><div class="phone"><video class="" src="media/sharky-path.mp4" poster="media/sharky-path.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></div><div class="phone"><video class="" src="media/sharky-card.mp4" poster="media/sharky-card.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></div><div class="phone"><video class="" src="media/sharky-friends.mp4" poster="media/sharky-friends.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></div></div></div></section><section id="forky" style="--g:#6A35E8;--d:#4B1FB8;--i:#FFFFFF"><video class="scene" src="media/forky-scene.mp4" poster="media/forky-scene.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
+<div class="in"><h2>Forky</h2><span class="get soon">Coming soon</span><div class="phones"><div class="phone"><video class="" src="media/forky-path.mp4" poster="media/forky-path.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></div><div class="phone"><video class="" src="media/forky-lesson.mp4" poster="media/forky-lesson.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></div><div class="phone"><video class="" src="media/forky-friends.mp4" poster="media/forky-friends.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video></div></div></div></section><nav class="more" id="apps" aria-label="More apps"><a href="https://apps.apple.com/app/id6838087749"><img src="icons/cooldown.png" alt="" loading="lazy">Cooldown</a><a href="https://apps.apple.com/app/id6785302781"><img src="icons/ridgeline.png" alt="" loading="lazy">Ridgeline</a><a href="https://apps.apple.com/app/id6785302644"><img src="icons/whisperbox.png" alt="" loading="lazy">Whisperbox</a><a href="https://apps.apple.com/app/id6785302618"><img src="icons/squall.png" alt="" loading="lazy">Squall</a><a href="https://apps.apple.com/app/id6785302772"><img src="icons/astral.png" alt="" loading="lazy">Astral</a><a href="https://apps.apple.com/app/id6785126872"><img src="icons/spice.png" alt="" loading="lazy">Spice</a><a href="https://apps.apple.com/app/id6785302957"><img src="icons/capsule.png" alt="" loading="lazy">Capsule</a><a href="https://apps.apple.com/app/id6785302585"><img src="icons/sunchase.png" alt="" loading="lazy">Sunchase</a><a href="https://apps.apple.com/app/id6785302612"><img src="icons/fieldmark.png" alt="" loading="lazy">Fieldmark</a><a href="https://apps.apple.com/app/id6785127245"><img src="icons/tonecraft.png" alt="" loading="lazy">Tonecraft</a><a href="https://apps.apple.com/app/id6785127598"><img src="icons/untangle.png" alt="" loading="lazy">Untangle</a><a href="https://apps.apple.com/app/id6785127766"><img src="icons/murmur.png" alt="" loading="lazy">Murmur</a><a href="https://apps.apple.com/app/id6785302833"><img src="icons/shroud.png" alt="" loading="lazy">Shroud</a><a href="https://apps.apple.com/app/id6785127708"><img src="icons/tally.png" alt="" loading="lazy">Tally</a><a href="https://apps.apple.com/app/id6785302714"><img src="icons/nocturne.png" alt="" loading="lazy">Nocturne</a><a href="https://apps.apple.com/app/id6785302745"><img src="icons/cardia.png" alt="" loading="lazy">Cardia</a><a href="https://apps.apple.com/app/id6785127512"><img src="icons/tremor.png" alt="" loading="lazy">Tremor</a><a href="https://apps.apple.com/app/id6785126924"><img src="icons/interval.png" alt="" loading="lazy">Interval</a><a href="https://apps.apple.com/app/id6785302642"><img src="icons/cueline.png" alt="" loading="lazy">Cueline</a></nav></main>
+<footer><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:brian.boler340@gmail.com">Contact</a><span>&copy; 2026 GlassKit</span></footer>
+<script>{const still=matchMedia('(prefers-reduced-motion:reduce)').matches;const io=new IntersectionObserver(l=>l.forEach(x=>{const v=x.target;if(x.isIntersecting&&!still)v.play().catch(()=>{});else v.pause()}));document.querySelectorAll('video').forEach(v=>{if(still)v.removeAttribute('autoplay');io.observe(v)})}</script>
+</body></html>
